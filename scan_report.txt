@@ -1,0 +1,10 @@
+===== Antivirus Scan Report =====
+Scan Date: 2026-06-19 23:31:14.912278
+
+safe.txt | 60ba664e379ce39818daa027ffd3a81b42cb585c5ef6d8a9f5d90b285e638c9d | SAFE
+malware.txt | 16f51d5d369e13335a2b00fb2856280b579b11175a9470a6afbed34d0bd456c8 | INFECTED
+
+===== Summary =====
+Total Files    : 2
+Safe Files     : 1
+Infected Files : 1
